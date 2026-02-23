@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BusTicketingSystem.Api/BusTicketingSystem.Api.csproj" />
+  <Project Path="BusTicketingSystem.Tests/BusTicketingSystem.Tests.csproj" Id="593439d4-9b38-4889-a0a3-5dd6c7090154" />
+</Solution>

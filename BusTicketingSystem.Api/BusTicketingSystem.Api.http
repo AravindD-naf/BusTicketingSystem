@@ -1,0 +1,6 @@
+@BusTicketingSystem.Api_HostAddress = http://localhost:5135
+
+GET {{BusTicketingSystem.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
